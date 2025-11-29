@@ -1,0 +1,32 @@
+{
+  "name": "koishi-plugin-good-morning-and-night",
+  "version": "1.1.0",
+  "description": "Koishi 早晚安插件 - 可爱的问候插件喵~",
+  "main": "lib/index.js",
+  "typings": "lib/index.d.ts",
+  "files": [
+    "lib",
+    "README.md"
+  ],
+  "keywords": [
+    "koishi",
+    "plugin",
+    "greeting",
+    "morning",
+    "night"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "koishi": "^4.0.0"
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
+
+
